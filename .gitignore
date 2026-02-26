@@ -1,0 +1,134 @@
+################################################################################
+# jPortal - Git ignore rules
+# Excludes build artifacts, local environments, user-specific configuration,
+# logs, archives and generated files.
+################################################################################
+
+############################
+# Python
+############################
+# Bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment configuration files
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Packaging / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+############################
+# Node / JavaScript
+############################
+# Dependency directories
+node_modules/
+
+# Frontend build output
+dist/
+.build/
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+############################
+# Java / Maven / Gradle
+############################
+# Build output
+target/
+build/
+.out/
+
+# Compiled artifacts
+*.class
+*.jar
+*.war
+
+# IDE project files
+.idea/
+.project
+.classpath
+.settings/
+*.iml
+
+############################
+# Logs
+############################
+*.log
+logs/
+*.tmp
+
+############################
+# Operating system files
+############################
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+############################
+# Local user configuration
+############################
+# User-specific configuration and cache directories
+.local/
+.config/
+.cache/
+
+# Shell / tool history files
+.bash_history
+.zsh_history
+.psql_history
+.python_history
+
+# Temporary / backup files
+*~
+*.swp
+*.swo
+*.old
+*.bak
+
+############################
+# Archives and large binary files
+############################
+*.zip
+*.tar.gz
+*.7z
+*.iso
+*.bin
+
+############################
+# Media and documents
+############################
+*.mp4
+*.mov
+*.pdf
+
+############################
+# Runtime data
+############################
+data/
+tmp/
+run/
+
+############################
+# User-specific directories
+############################
+.ssh/
+
+################################################################################
+# End of file
+################################################################################
